@@ -12,7 +12,7 @@ export const portfolioData = {
     intro: "I build accessible, responsive, and beautiful web applications.",
     ctaText: "Let’s Connect",
   },
-  about: "I am a passionate developer with a love for clean UI/UX and component-driven architecture. Currently studying at Nexus Front-End Boot Camp, I am eager to transition into the tech industry and build products that make a difference.",
+  about: "I am a passionate front-end developer with a strong interest in building responsive, user-friendly, and visually appealing web applications. I enjoy creating clean, reusable components and writing maintainable code using modern web technologies. Currently, I am studying at the Nexus Front-End Boot Camp, where I am strengthening my skills in HTML, CSS, JavaScript, React, and Git. My goal is to grow as a software developer and build innovative digital products that solve real-world problems while delivering a great user experience.",
   skills: [
     { id: 1, name: "HTML5", icon: "🌐" },
     { id: 2, name: "CSS3", icon: "🎨" },
@@ -22,7 +22,7 @@ export const portfolioData = {
   ],
   projects: [
     {
-      id: 2,
+      id: 1,
       title: "Cinema App Project",
       description: "A movie browsing interface showcasing featured films and search functionality.",
       techStack: ["HTML", "CSS", "JavaScript"],
@@ -30,7 +30,7 @@ export const portfolioData = {
       repoLink: "#",
     },
     {
-      id: 3,
+      id: 2,
       title: "Todo List App Project",
       description: "A task manager app with add, remove, and completed task tracking.",
       techStack: ["HTML", "CSS", "JavaScript"],
@@ -38,7 +38,7 @@ export const portfolioData = {
       repoLink: "#",
     },
     {
-      id: 4,
+      id: 3,
       title: "Tic Tac Toe Game Project",
       description: "A classic Tic Tac Toe game with player turns and win detection.",
       techStack: ["HTML", "CSS", "JavaScript"],
@@ -46,7 +46,7 @@ export const portfolioData = {
       repoLink: "#",
     },
     {
-      id: 5,
+      id: 4,
       title: "FocusFrame Media",
       description: "A landing page for a media studio, designed with clean visuals and animations.",
       techStack: ["HTML", "CSS"],
@@ -54,7 +54,7 @@ export const portfolioData = {
       repoLink: "#",
     },
     {
-      id: 6,
+      id: 5,
       title: "I Love Anime",
       description: "A fan page celebrating anime titles and fandom content.",
       techStack: ["HTML", "CSS"],
@@ -62,7 +62,7 @@ export const portfolioData = {
       repoLink: "#",
     },
     {
-      id: 7,
+      id: 6,
       title: "What I Love",
       description: "A personal showcase page for favorite hobbies and interests.",
       techStack: ["HTML", "CSS"],
