@@ -73,6 +73,8 @@ export const portfolioData = {
   contact: {
     email: "amanuelmebratu1@gmail.com",
     github: "https://github.com/amen-meb",
+    linkedin: "https://www.linkedin.com/in/amen-meb/",
+    instagram: "https://www.instagram.com/amen_meb/",
     telegram: "https://t.me/amen_meb",
     phone_no: "0925386343",
   }
