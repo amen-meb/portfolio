@@ -23,7 +23,7 @@ export const portfolioData = {
     { id: 4, name: "React", icon: "⚛️" },
     { id: 5, name: "Git & GitHub", icon: "🐙" },
   ],
-  
+
   projects: [
     {
       id: 1,
@@ -62,7 +62,7 @@ export const portfolioData = {
       title: "I Love Anime",
       description: "A fan page celebrating anime titles and fandom content.",
       techStack: ["HTML", "CSS"],
-      liveLink: "https://i-love-anime-five.vercel.app/index.html",
+      liveLink: "https://i-love-anime-qprd.vercel.app/",
       repoLink: "https://github.com/amen-meb/I_love_Anime",
     },
 
