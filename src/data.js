@@ -13,9 +13,11 @@ export const portfolioData = {
     ctaText: "Let’s Connect",
   },
 
+  about: `I'm Amanuel Mebratu, a Mechanical Engineering student at Addis Ababa University and an aspiring front-end developer. I enjoy building responsive, user-friendly, and visually appealing web applications with clean, maintainable code.
 
-  about: "I am a passionate front-end developer with a strong interest in building responsive, user-friendly, and visually appealing web applications. I enjoy creating clean, reusable components and writing maintainable code using modern web technologies. Currently, I am studying at the Nexus Front-End Boot Camp, where I am strengthening my skills in HTML, CSS, JavaScript, React, and Git. My goal is to grow as a software developer and build innovative digital products that solve real-world problems while delivering a great user experience.",
+Currently, I am studying at the Nexus Front-End Boot Camp, where I am strengthening my skills in HTML, CSS, JavaScript, React, and Git. I enjoy solving problems, learning new technologies, and creating reusable components that deliver a great user experience.
 
+My goal is to grow as a software developer and build innovative digital products that solve real-world problems.`,
   skills: [
     { id: 1, name: "HTML5", icon: "🌐" },
     { id: 2, name: "CSS3", icon: "🎨" },
