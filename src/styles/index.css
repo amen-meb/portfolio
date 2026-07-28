@@ -21,9 +21,23 @@ section {
 }
 
 /* Typography */
-h1 { font-size: 3rem; margin-bottom: 10px; color: #f8fafc; }
-h2 { font-size: 2rem; margin-bottom: 20px; color: #e2e8f0; }
-p { font-size: 1.1rem; line-height: 1.6; color: #cbd5e1; }
+h1 { 
+  font-size: 3rem; 
+  margin-bottom: 10px; 
+  color: #f8fafc; 
+}
+
+h2 { 
+  font-size: 2rem; 
+  margin-bottom: 20px; 
+  color: #e2e8f0; 
+}
+
+p { 
+  font-size: 1.1rem; 
+  line-height: 1.6; 
+  color: #cbd5e1; 
+}
 
 /* Buttons */
 .btn {
