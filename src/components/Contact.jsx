@@ -1,3 +1,8 @@
+import githubIcon from "../assets/github-color.svg";
+import telegramIcon from "../assets/telegram.svg";
+import linkedinIcon from "../assets/linkedin.svg";
+import instagramIcon from "../assets/instagram.svg";
+
 export default function Contact({ contact }) {
   return (
     <section id="contact" className="contact-section">
@@ -26,10 +31,19 @@ export default function Contact({ contact }) {
 
           <div className="contact-social">
             <a href={contact.github} target="_blank" rel="noreferrer">
-              GitHub
+              <img src={githubIcon} alt="GitHub" className="social-icon" />
             </a>
+
             <a href={contact.telegram} target="_blank" rel="noreferrer">
-              Telegram
+              <img src={telegramIcon} alt="Telegram" className="social-icon" />
+            </a>
+
+            <a href={contact.linkedin} target="_blank" rel="noreferrer">
+              <img src={linkedinIcon} alt="LinkedIn" className="social-icon" />
+            </a>
+
+            <a href={contact.instagram} target="_blank" rel="noreferrer">
+              <img src={instagramIcon} alt="Instagram" className="social-icon" />
             </a>
           </div>
         </div>
