@@ -18,6 +18,7 @@ export const portfolioData = {
 Currently, I am studying at the Nexus Front-End Boot Camp, where I am strengthening my skills in HTML, CSS, JavaScript, React, and Git. I enjoy solving problems, learning new technologies, and creating reusable components that deliver a great user experience.
 
 My goal is to grow as a software developer and build innovative digital products that solve real-world problems.`,
+ 
   skills: [
     { id: 1, name: "HTML5", icon: "🌐" },
     { id: 2, name: "CSS3", icon: "🎨" },
